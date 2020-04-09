@@ -50,7 +50,7 @@ $ ./install_compiler.py --install-path <POPCORN PATH> --install-all --threads 8
 - The compiler, including supporting libraries and tools, is now installed at `<POPCORN PATH>`. You can use the the provided Makefile in "popcorn-compiler/util/Makefile.pyalign.template" to build applications. The makefile template expects that the entire application's source is contained in a single directory.
 
 
-Example: Combile NPB Benchmark Suite
+Example: Compile NPB Benchmark Suite
 ------------------------------------
 
 We provide a port of NPB benchmark suite modified to run core computation on a remote node. The modified benchmark is comprised of 9 programs (bt, cg, ep, ft, is, lu , mg, sp, and ua) and three workloads (S, A, and B).
