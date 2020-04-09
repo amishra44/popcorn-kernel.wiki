@@ -1,7 +1,7 @@
 Overview 
 --------
 
-This guide describes how to set up a testing environment for Popcorn Linux using qemu virtual machines. Basically, we will run two VMs - one for x86 and one for arm - on a x86 host, where the host and VMs are connected over Ethernet. To ease the testing, we will compile the kernel at the host (not inside of the VMs) and boot VMs using the kernel on the host's file system. The examples and commands are based on Debian 8 Jessie, but you may use Ubuntu as well.
+This guide describes how to set up a testing environment for Popcorn Linux using QEMU virtual machines. Basically, we will run two VMs - one for x86 and one for arm - on a x86 host, where the host and VMs are connected over Ethernet. To simplify the testing, we will compile the kernel at the host (not inside of the VMs) and boot VMs using the kernel on the host's file system. The examples and commands are based on Debian 8 Jessie, but you may use Ubuntu as well.
 
 ```
 --------------   --------------
@@ -22,20 +22,22 @@ This guide describes how to set up a testing environment for Popcorn Linux using
 
 Prerequisites
 ---------------------
-- The machine should have:
+The host machine should have:
+- Hardware
+    - x86_64 CPU
     - At least 20 GB of storage
-    - 8 GB of RAM (qemu scripts below initiate VMs with 4 GB each. You can change `-m` option in the scripts to use different size of memory)
-    - WHAT OPERATING SYSTEM? (HERE LINUX ONLY, BUT IN THE NEW VERSION WE NEED TO SUPPORT ALSO WIN AND OSX)
+    - 8 GB of RAM
+- Software
+    - Linux (Ubuntu 16.04 or Debian Jessie).
+    - QEMU. Installation instructions are available [[here|https://www.qemu.org/download/]].
 
 Prepare for the setup
 ---------------------
-- Let's start with updating apt repository and install some utilities:
+- Update apt repository and install required utilities:
 ```
 $ sudo apt-get update
 $ sudo apt-get install build-essential libssl-dev libncursesw5-dev git curl bc
 ```
-
-WE NEED TO INSTALL QEMU (HOW TO PROVIDE DIFFERENT GUIDES FOR LINUX, WINDOWS, AND OSX?)
 
 - Download following files and place them in the same directory on the host. Rename the kernel source file accordingly after downloading.
 
@@ -63,8 +65,6 @@ $ git clone https://github.com/ssrg-vt/popcorn-kernel.git
 
 Set up the host network interface
 ---------------------------------
-
-NEED TO PROVIDE THIS GUIDE ALSO FOR WINDOWS AND OSX
 
 To provide network interfaces to the host and VMs at the same time, we make the host's NIC as a bridged interface and tap VMs' NICs to the bridged interface. We assume the host uses 10.4.4.10, x86 VM 10.4.4.100, and ARM VM 10.4.4.101 in 10.4.4.0/24 subnet. Change `address`, `netmask`, `gateway` and `dns-nameservers` fields accordingly if you want to use other IP addresses/subnet.
 
