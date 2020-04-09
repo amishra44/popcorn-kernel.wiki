@@ -9,7 +9,7 @@ Several wiki pages you may want to read:
 Setup and Testing
 * [[Quick VM Setup|Quick VM Setup]]
 * [[Build VM Images|Build VM Images]]
-* [[Compile and Run Applicatoins|Compile and Run Applications]]
+* [[Compile and Run Applications|Compile and Run Applications]]
 * [[Cavium ThunderX Setup|Cavium ThunderX Setup]]
 
 Internals
