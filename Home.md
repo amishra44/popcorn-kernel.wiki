@@ -13,14 +13,13 @@ Setup and Testing
 * [[Cavium ThunderX Setup|Cavium ThunderX Setup]]
 
 Internals
-* [[How migration works|How migration works]]
-* [[Page fault handling|Page fault handling]]
+* [[How Migration Works|How Migration Works]]
+* [[Page Fault Handling|Page Fault Handling]]
 
 Troubleshooting
-* [[Common issues|Common issues]]
-* [[Kernel debugging|Kernel debugging]]
-* [[Page fault handling|Page fault handling]]
+* [[Common Issues|Common Issues]]
+* [[Kernel Debugging|Kernel Debugging]]
 
 Support
-* [[Contact us|Contact us]]
-* [[Submit an issue|Submit an issue]]
+* [[Contact Us|Contact Us]]
+* [[Submit an Issue|Submit an Issue]]
