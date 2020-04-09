@@ -100,3 +100,5 @@ popcorn@x86:~$ ./ep
 ```
 
 - By default, kernels print out many debug messages to ensure the program execution and to help debugging. You can turn off them by unsetting `CONFIG_POPCORIN_DEBUG_PROCESS_SERVER`, `CONFIG_POPCORN_DEBUG_PAGE_SERVER`, and `CONFIG_POPCORN_DEBUG_VMA_SERVER` from the kernel configuration (e.g., `.config`) or  `Popcorn Distributed Execution Support/Log debug messages for Popcorn` from the menuconfig.
+
+You can also write your own [[applications with migration support|Write Applications with Migration Support]].
