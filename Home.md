@@ -8,8 +8,8 @@ Several wiki pages you may want to read:
 
 - Setup and Testing
   - [[Quick VM Setup|Quick VM Setup]]
-  - [[Build VM Images|Build VM Images]]
   - [[Compile and Run Applications|Compile and Run Applications]]
+  - [[Build VM Images|Build VM Images]]
   - [[Cavium ThunderX Setup|Cavium ThunderX Setup]]
 - Internals
   - [[How Migration Works|How Migration Works]]
