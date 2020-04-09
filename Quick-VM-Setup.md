@@ -19,7 +19,7 @@ This guide describes how to set up a testing environment for Popcorn Linux using
 -------------------------------   ------------
 
 ```
-To simplify the testing, we will compile the kernel at the host (not inside of the VMs) and boot VMs using the kernel on the host's file system. We will use pre-built VM images for x86 and ARM. See [[Build VM Images|Build VM Images]] if you want to build your own VM images. The examples and commands are based on Debian 8 Jessie, but you may use Ubuntu as well.
+To simplify the testing, we will compile the kernel at the host (not inside of the VMs) and boot VMs using the kernel on the host's file system. We will use pre-built VM images for x86 and ARM. See [[Build VM Images|Build VM Images]] if you want to build your own VM images. The examples and commands are based on Debian 8 Jessie, but you may use Ubuntu 16.04 as well.
 
 
 Prerequisites
@@ -30,7 +30,7 @@ The host machine should have:
     - At least 20 GB of storage
     - 8 GB of RAM
 - Software
-    - Linux (Ubuntu 16.04 or Debian Jessie).
+    - Linux (Debian 8 Jessie or Ubuntu 16.04).
     - QEMU. Installation instructions are available [[here|https://www.qemu.org/download/]].
 
 Prepare for the setup
