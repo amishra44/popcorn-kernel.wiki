@@ -6,18 +6,21 @@ Popcorn can be run on **the real hardware setting** or **the VM setting**. If yo
 
 Several wiki pages you may want to read:
 
-* Setup and Testing
-** [[Quick VM Setup|Quick VM Setup]]
-** [[Build VM Images|Build VM Images]]
-** [[Compile and Run Applicatoins|Compile and Run Applications]]
-** [[Cavium ThunderX Setup|Cavium ThunderX Setup]]
-* Internals
-** [[How migrtion works|How migration works]]
-** [[Page fault handling|Page fault handling]]
-* Troubleshooting
-** [[Common issues|Common issues]]
-** [[Kernel debugging|Kernel debugging]]
-** [[Page fault handling|Page fault handling]]
-* Support
-** [[Contact us|Contact us]]
-** [[Submit an issue|Submit an issue]]
+Setup and Testing
+* [[Quick VM Setup|Quick VM Setup]]
+* [[Build VM Images|Build VM Images]]
+* [[Compile and Run Applicatoins|Compile and Run Applications]]
+* [[Cavium ThunderX Setup|Cavium ThunderX Setup]]
+
+Internals
+* [[How migration works|How migration works]]
+* [[Page fault handling|Page fault handling]]
+
+Troubleshooting
+* [[Common issues|Common issues]]
+* [[Kernel debugging|Kernel debugging]]
+* [[Page fault handling|Page fault handling]]
+
+Support
+* [[Contact us|Contact us]]
+* [[Submit an issue|Submit an issue]]
